@@ -39,7 +39,7 @@ public class StatefulButtonHandler : ButtonHandler
 
     private void GoToStateIfConnected(Microsoft.Maui.Controls.View element, string state)
     {
-        if (element.Handler == this && PlatformView is not null)
+        if (element.Handler == this && ((IElementHandler)this).PlatformView is not null)
         {
             GoToState(element, state);
         }
